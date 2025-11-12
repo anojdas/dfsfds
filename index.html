@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jalwa Games — Landing Page</title>
+<style>
+  /* Reset & basic */
+  * {margin:0; padding:0; box-sizing:border-box;}
+  body {
+    min-height:100vh;
+    font-family:'Poppins',sans-serif;
+    background:#000814;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    padding-bottom:50px;
+    overflow-x:hidden;
+    cursor:pointer;
+    color:#fff;
+  }
+
+  /* Top Logo */
+  .top-logo {
+    margin-top:30px;
+    width:160px;
+    filter: drop-shadow(0 0 8px #00ffff);
+    animation: floatLogo 3s ease-in-out infinite;
+    z-index:5;
+  }
+  @keyframes floatLogo { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-8px);} }
+
+  /* Glow circles optimized */
+  .glow {position:absolute;border-radius:50%;filter:blur(80px);opacity:0.4;animation:float 12s ease-in-out infinite;z-index:0;}
+  .blue {width:300px;height:300px;background:radial-gradient(circle,#0066ff80,transparent 70%);top:10%;left:15%;}
+  .green {width:250px;height:250px;background:radial-gradient(circle,#00ff9680,transparent 70%);bottom:15%;right:10%;}
+  .aqua {width:200px;height:200px;background:radial-gradient(circle,#00ffff60,transparent 70%);top:50%;left:60%;}
+  @keyframes float {0%,100%{transform:translateY(0) scale(1);opacity:0.4;}50%{transform:translateY(-20px) scale(1.05);opacity:0.7;}}
+
+  /* Buttons */
+  .btn-container {
+    margin-top:25px;
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+    z-index:5;
+  }
+  .btn {
+    padding:10px 25px;
+    border-radius:10px;
+    border:1px solid rgba(0,255,255,0.4);
+    background:rgba(0,0,20,0.6);
+    backdrop-filter:blur(8px);
+    font-size:0.95rem;
+    font-weight:500;
+    letter-spacing:1px;
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:all 0.3s ease;
+  }
+  .btn.login {color:#00ffff;}
+  .btn.register, .btn.join {color:#0099ff;border-color:rgba(0,153,255,0.5);}
+  .btn:hover {transform:scale(1.05);color:#00ffae;}
+
+  /* Bottom image */
+  .bottom-img {
+    margin-top:25px;
+    width:90%;
+    max-width:500px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,255,255,0.3);
+    animation: floatLogo 4s ease-in-out infinite;
+  }
+
+  /* Texts */
+  .welcome-text {margin-top:15px;font-size:2rem;font-weight:700;color:#00ffff;text-align:center;text-shadow:0 0 15px #00ffff,0 0 30px #0099ff;animation:glowPulse 2s infinite;}
+  .site-name {margin-top:5px;font-size:2.6rem;font-weight:800;color:#007bff;text-shadow:0 0 20px #007bff,0 0 40px #00aaff;animation:glowPulseBlue 3s infinite;}
+  .platform {margin-top:3px;font-size:1.2rem;font-weight:600;color:#fff;opacity:0.9;text-align:center;}
+  .bonus-text {margin-top:8px;font-size:1.5rem;font-weight:700;color:#fff;text-align:center;text-shadow:0 0 15px #00ffff;}
+
+  /* Info box */
+  .info-box {
+    margin-top:15px;
+    width:90%;
+    max-width:650px;
+    background:rgba(0,0,20,0.5);
+    border-radius:12px;
+    padding:15px 20px;
+    text-align:center;
+    font-size:0.9rem;
+    line-height:1.5;
+    box-shadow:0 0 10px rgba(0,255,255,0.2);
+    backdrop-filter:blur(6px);
+  }
+
+  /* Animations */
+  @keyframes glowPulse {0%,100%{text-shadow:0 0 15px #00ffff,0 0 30px #0099ff;}50%{text-shadow:0 0 30px #00ffff,0 0 60px #0099ff;}}
+  @keyframes glowPulseBlue {0%,100%{text-shadow:0 0 20px #007bff,0 0 40px #00aaff;}50%{text-shadow:0 0 35px #0099ff,0 0 60px #00ccff;}}
+</style>
+</head>
+<body>
+
+  <img src="https://ossimg.jalwa-jalwa.com/Jalwa/other/h5setting_20250315141734j61m.png" alt="Top Logo" class="top-logo">
+
+  <div class="glow blue"></div>
+  <div class="glow green"></div>
+  <div class="glow aqua"></div>
+
+  <div class="btn-container">
+    <a href="https://jgame1.com/#/register?invitationCode=313837044536" target="_blank" class="btn login">LOGIN</a>
+    <a href="https://jgame1.com/#/register?invitationCode=313837044536" target="_blank" class="btn register">REGISTER</a>
+    <a href="https://t.me/+YSG4jbSOdwVmY2I1" target="_blank" class="btn join">JOIN PREDICTION</a>
+  </div>
+
+  <img src="https://jalwaimg.jalwa-jalwa.com/Jalwa/banner/Banner_20250609132654h9f7.jpg" alt="Bottom Banner" class="bottom-img">
+
+  <div class="welcome-text">WELCOME TO</div>
+  <div class="site-name">JALWA GAMES</div>
+  <div class="platform">Platform</div>
+  <div class="bonus-text">Register Now & Get ₹500 Sign Up Bonus</div>
+
+  <div class="info-box">
+    Jalwa Games is a premium online gaming platform designed for players who seek thrilling and rewarding entertainment. 
+    With our intuitive interface and seamless experience, we offer an electrifying environment for both beginners and experienced gamers. 
+    Dive into dynamic challenges, explore exciting features, and sharpen your skills in our vibrant gaming universe. 
+    Join Jalwa Games today and experience the ultimate playground of excitement!
+  </div>
+
+</body>
+</html>
